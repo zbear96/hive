@@ -93,8 +93,22 @@ Use Hive when you need:
 git clone https://github.com/adenhq/hive.git
 cd hive
 
-# Run quickstart setup
-./quickstart.sh
+### For Windows Users:
+1. Open PowerShell (search for it in Start menu)
+2. Type: wsl --install
+3. Restart your computer
+4. Open "Ubuntu" from Start menu
+5. Type: ./quickstart.sh
+
+### For Mac Users:
+1. Open "Terminal" app (search in Spotlight)
+2. Type: ./quickstart.sh
+3. Press Enter
+
+### For Linux Users:
+1. Open Terminal
+2. Type: ./quickstart.sh
+3. Press Enter
 ```
 
 This sets up:
